@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f8;
+    color: #333;
+    transition: 0.3s;
+}
+
+header {
+    background: #6c63ff;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.toggle {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.hero {
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 6px 0;
+}
+
+/* Skill bars */
+.bar {
+    background: #ddd;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.progress {
+    height: 15px;
+    border-radius: 20px;
+}
+
+.html { width: 80%; background: #ff5722; }
+.css { width: 70%; background: #2196f3; }
+.js { width: 50%; background: #fbc02d; }
+.java { width: 60%; background: #4caf50; }
+
+footer {
+    background: #6c63ff;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Dark Mode */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark section {
+    background: #1e1e1e;
+}
+
+.dark header,
+.dark footer {
+    background: black;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    section {
+        margin: 10px;
+    }
+}
+
